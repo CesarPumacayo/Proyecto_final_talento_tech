@@ -52,7 +52,7 @@ El servidor corre por defecto en `http://localhost:3000`.
 ### Productos
 
 | Método | Ruta | Descripción | Protegida |
-
+|--------|------|-------------|-----------|
 | GET | `/api/products` | Lista todos los productos | No |
 | GET | `/api/products/:id` | Obtiene un producto por ID | No |
 | POST | `/api/products/create` | Crea un nuevo producto | Sí (Bearer token) |
